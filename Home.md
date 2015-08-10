@@ -11,7 +11,7 @@ Easiest is to increase debug level on the fly with the running sensorfwd:
 
 from commandline:
         devel-su
-        kill -USR1 `pgrep sensorfwd`
+        kill -USR1 /`pgrep sensorfwd/`
 
 two times for highest output level.
 
