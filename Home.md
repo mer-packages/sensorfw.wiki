@@ -13,7 +13,7 @@ from commandline:
         devel-su   
         kill -USR1 \`pgrep sensorfwd\`
 
-two times for highest output level.
+twice for highest output level.
 
 For status report:    
         devel-su   
