@@ -9,12 +9,14 @@ Easiest is to increase debug level on the fly with the running sensorfwd:
 
 ### Dynamically increase debug level
 
-from commandline (as root):
+from commandline:
+        devel-su
         kill -USR1 `pgrep sensorfwd`
 
 two times for highest output level.
 
 For status report:
+        devel-su
         kill -USR2 `pgrep sensorfwd`
 
 ### Static increase debugging level
@@ -24,10 +26,12 @@ If running from systemd, edit
     --log-level=warning
 to 
     --log-level=test 
-
-    systemctl daemon-reload
+then run
+        devel-su
+        systemctl daemon-reload
 
 Then reboot or 
-    systemctl restart sensorfw
+        systemctl restart sensorfw
     
-
+Output can be seen with
+        journalctl -af
