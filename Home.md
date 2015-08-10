@@ -17,7 +17,7 @@ two times for highest output level.
 
 For status report:
         devel-su
-        kill -USR2 `pgrep sensorfwd`
+        kill -USR2 \`pgrep sensorfwd\`
 
 ### Static increase debugging level
 
