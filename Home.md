@@ -25,7 +25,7 @@ For status report:
 ### Static increase debugging level
 
 If running from systemd, edit
-/lib/systemd/system/sensorfw.service and change 
+/lib/systemd/system/sensorfwd.service and change 
     --log-level=warning
 to 
     --log-level=test 
