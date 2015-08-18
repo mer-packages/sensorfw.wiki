@@ -34,6 +34,6 @@ then run
         systemctl daemon-reload    
 
 Then reboot or    
-        systemctl restart sensorfw
+        systemctl restart sensorfwd
     
 
