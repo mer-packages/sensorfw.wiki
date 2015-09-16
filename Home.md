@@ -9,14 +9,14 @@ Easiest is to increase debug level on the fly with the running sensorfwd:
 
 Output can be seen with
 ```    
-        journalctl -af
+journalctl -af
 ```
 ### Dynamically increase debug level
 
 from commandline:
 ```
-        devel-su   
-        kill -USR1 \`pgrep sensorfwd\`
+devel-su   
+kill -USR1 \`pgrep sensorfwd\`
 ```
 
 twice for highest output level.
@@ -24,8 +24,8 @@ twice for highest output level.
 For status report:    
 
 ```
-        devel-su   
-        kill -USR2 \`pgrep sensorfwd\`
+devel-su   
+kill -USR2 \`pgrep sensorfwd\`
 ```
 ### Static increase debugging level
 
@@ -37,8 +37,8 @@ to
 then run    
 
 ```
-        devel-su    
-        systemctl daemon-reload    
+devel-su    
+systemctl daemon-reload    
 ```
 Then reboot or    
 
