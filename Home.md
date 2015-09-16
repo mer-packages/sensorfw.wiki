@@ -42,6 +42,6 @@ then run
 ```
 Then reboot or    
 
-```        systemctl restart sensorfwd
-    
+```        
+systemctl restart sensorfwd    
 ```
