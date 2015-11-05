@@ -35,9 +35,11 @@ If running from systemd, edit
 to 
     --log-level=test 
 or do:
+
+```
 devel-su
 sed -i -e 's/--log-level=warning/--log-level=test/' /lib/systemd/system/sensorfwd.service
-
+```
 then run    
 
 ```
